@@ -1,4 +1,9 @@
 {
     "python.terminal.useEnvFile": true,
-    "python.defaultInterpreterPath": "backend/.venv/bin/python"
+    "python.defaultInterpreterPath": "backend/.venv/bin/python",
+    "[typescript][typescriptreact][javascript][json][css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+    "eslint.workingDirectories": ["frontend"]
 }
